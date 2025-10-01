@@ -6,13 +6,15 @@ int main()
 {
     std::string filename = "test.txt";
     
-    Console::Log("Fuck");
-    Console::Log_Warn("Shit");
-    Console::Log_Error("PISS");
+    Console::Log("Log");
+    Console::Log_Warn("Warning Log");
+    Console::Log_Error("Error Log");
     File::Write("Hello World!", std::ofstream(filename));
 
+	//reading the content of the file we just created
     std::string read = File::Read_to_String(std::ifstream(filename));
 
+	
     Console::Log_Warn(read);
     Console::Log("Succesfully created file!");
     Console::Log("Reading file content..");
